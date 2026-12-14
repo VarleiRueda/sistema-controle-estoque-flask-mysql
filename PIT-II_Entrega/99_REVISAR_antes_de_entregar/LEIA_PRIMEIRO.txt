@@ -1,0 +1,18 @@
+ATENCAO - NAO ENTREGUE ESTE ARQUIVO ANTES DE RESOLVER ESTE PONTO
+
+O arquivo desta pasta e o documento de entrega com 5 testes de colegas ja preenchidos.
+Ele foi guardado aqui sem alteracoes, para nao perder o que foi digitado.
+
+O que foi observado:
+- Tres dos cinco testes tem data posterior a 12/11/2026 (14/11/26 e 15/11/26).
+- Ainda nao existe endereco hospedado do sistema para os colegas testarem.
+- Cada colega aparece testando uma unica funcionalidade, e as respostas estao nos campos trocados.
+
+O PDF da atividade pede as 5 opinioes reais, como prova do teste, e pede para nao esconder as falhas.
+Testes que nao aconteceram nao podem ser entregues como se tivessem acontecido.
+
+O que fazer:
+1. Se os testes ja aconteceram de verdade, peca a cada colega para preencher o template da pasta 04_Testes_e_Laudo
+   e guarde a evidencia (formulario original). Corrija as datas para as reais.
+2. Se ainda nao aconteceram, use o documento da pasta 01_Atividade_de_Entrega e preencha as tabelas
+   somente depois que os testes forem feitos.

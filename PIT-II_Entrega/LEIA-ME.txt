@@ -1,0 +1,40 @@
+PIT-II - SISTEMA DE CONTROLE DE ESTOQUE
+Pasta organizada em 12/11/2026
+
+COMO A PASTA ESTA ORGANIZADA
+00_Material_da_Disciplina    PDF com as orientacoes e o formulario de entrega em branco
+01_Atividade_de_Entrega      Documento de entrega preenchido (testes dos colegas em branco)
+02_Codigo\estoque_pit2       Codigo do sistema, limpo, pronto para GitHub e PythonAnywhere
+03_Banco_de_Dados            Modelo conceitual, modelo ER, projeto fisico e schema.sql
+04_Testes_e_Laudo            Template de teste para os colegas e rascunho do laudo
+05_Videos                    Onde guardar os videos (roteiro no link abaixo)
+06_Evidencias                Onde guardar os prints (lista do que coletar)
+98_Versoes_antigas           Versoes anteriores. NAO entregar.
+99_REVISAR_antes_de_entregar Leia o aviso dentro da pasta antes de qualquer envio
+
+O QUE JA ESTA PRONTO
+- Sistema funcionando com MySQL; 25 testes automatizados passam
+- Documentacao, modelos do banco e laudo dentro do documento de entrega
+- Template de teste e roteiro dos dois videos
+
+O QUE AINDA FALTA
+1. Documentacao do PIT-I original, para o campo "Documentacao" bater com ele
+2. Repositorio publico no GitHub (link)
+3. Sistema hospedado, por exemplo no PythonAnywhere (link)
+4. Testes reais de 5 colegas, cada um com o template, e o PDF com as 5 opinioes
+5. Prints dos casos T01 a T13 e do "python -m pytest -v" (pasta 06_Evidencias)
+6. Correcoes decorrentes dos testes e atualizacao do laudo
+7. Dois videos: solucao completa (minimo 5 min) e mudancas (ate 5 min)
+8. Preencher os links no documento de entrega e enviar no AVA, conforme o professor-tutor
+
+DOCUMENTOS ONLINE
+Template de teste: https://claude.ai/artifact/CmGyts6PqFWHRGzpzApKE9
+Laudo (rascunho):  https://claude.ai/artifact/XJY5xVU6sNEoZRhFPYxAiP
+Roteiro dos videos: https://claude.ai/artifact/2L8G84Rge3h9MvFv4TiF9r
+
+COMO INICIAR O SISTEMA NO POWERSHELL
+cd "C:\VarleiGeral\Atividade_Diego_Araujo\Atividade_2\estoque_pit2\estoque_pit2"
+docker start meu-mysql
+$env:DB_PASSWORD="123456"
+python app.py
+Depois abra http://127.0.0.1:5000

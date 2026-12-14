@@ -1,0 +1,7 @@
+EVIDENCIAS A COLETAR (salve os prints nesta pasta, com o numero no nome do arquivo)
+[ ] 01 a 13 - um print para cada caso de teste T01 a T13 do laudo
+[ ] 14 - terminal com "python -m pytest -v" mostrando 25 passed
+[ ] 15 - consulta ao banco depois das movimentacoes (SELECT codigo, nome, quantidade FROM produtos;)
+[ ] 16 - formularios preenchidos pelos 5 colegas (em PDF)
+[ ] 17 - prints antes e depois de cada correcao feita a partir dos testes
+Ja existe: print do painel em execucao com MySQL (06/11/2026), dentro do documento de entrega.

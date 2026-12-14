@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block titulo %}{{ titulo }}{% endblock %}
+{% block conteudo %}
+<h1>{{ titulo }}</h1>
+<form method="post" class="formulario" novalidate>
+  <label>Nome *
+    <input type="text" name="nome" maxlength="80" required value="{{ categoria.nome or '' }}">
+  </label>
+  <label>Descrição
+    <input type="text" name="descricao" maxlength="255" value="{{ categoria.descricao or '' }}">
+  </label>
+  <div class="acoes">
+    <button class="botao">Salvar</button>
+    <a class="botao botao-claro" href="{{ url_for('categorias.listar') }}">Cancelar</a>
+  </div>
+</form>
+{% endblock %}

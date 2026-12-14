@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% block titulo %}{{ titulo }}{% endblock %}
+{% block conteudo %}
+<h1>{{ titulo }}</h1>
+
+{% if not categorias %}
+  <p class="vazio">Cadastre uma <a href="{{ url_for('categorias.nova') }}">categoria</a> antes de criar produtos.</p>
+{% else %}
+<form method="post" class="formulario" novalidate>
+  <div class="grade">
+    <label>Código *
+      <input type="text" name="codigo" maxlength="30" required value="{{ produto.codigo or '' }}">
+    </label>
+    <label>Nome *
+      <input type="text" name="nome" maxlength="120" required value="{{ produto.nome or '' }}">
+    </label>
+  </div>
+
+  <div class="grade">
+    <label>Categoria *
+      <select name="categoria_id" required>
+        <option value="">Selecione…</option>
+        {% for c in categorias %}
+          <option value="{{ c.id }}" {{ 'selected' if produto.categoria_id|string == c.id|string }}>{{ c.nome }}</option>
+        {% endfor %}
+      </select>
+    </label>
+    <label>Preço (R$) *
+      <input type="text" name="preco" inputmode="decimal" required value="{{ produto.preco or '' }}">
+    </label>
+  </div>
+
+  <div class="grade">
+    {% if editando %}
+      <label>Saldo atual
+        <input type="text" value="{{ produto.quantidade }}" disabled>
+        <small>Para alterar o saldo, use uma movimentação.</small>
+      </label>
+    {% else %}
+      <label>Quantidade inicial
+        <input type="number" name="quantidade" min="0" value="{{ produto.quantidade or 0 }}">
+      </label>
+    {% endif %}
+    <label>Estoque mínimo
+      <input type="number" name="estoque_minimo" min="0" value="{{ produto.estoque_minimo if produto.estoque_minimo is not none else 5 }}">
+    </label>
+  </div>
+
+  <div class="acoes">
+    <button class="botao">Salvar</button>
+    <a class="botao botao-claro" href="{{ url_for('produtos.listar') }}">Cancelar</a>
+  </div>
+</form>
+{% endif %}
+{% endblock %}

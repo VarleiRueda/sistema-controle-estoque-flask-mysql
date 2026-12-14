@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% block titulo %}Erro interno{% endblock %}
+{% block conteudo %}
+<h1>Algo deu errado</h1>
+<p class="vazio">Não foi possível concluir a operação. Verifique se o banco de dados está acessível e <a href="{{ url_for('index') }}">tente novamente</a>.</p>
+{% endblock %}
